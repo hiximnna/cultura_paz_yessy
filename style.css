@@ -1,0 +1,59 @@
+/* Estilos para Cultura de Paz */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f0f6ff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #b7d1e7;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+h1 {
+    font-size: 2.2em;
+}
+
+h2 {
+    font-weight: 400;
+}
+
+section {
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+    background: rgb(114, 115, 133);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h3 {
+    color: #72a1c9;
+    border-bottom: 2px solid #7f94a7;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 20px;
+}
+
+img {
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    background-color: #1d344e;
+    color: white;
+    padding: 15px;
+    font-size: 0.9em;
+}
